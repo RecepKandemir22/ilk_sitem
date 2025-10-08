@@ -1,0 +1,135 @@
+body{
+  height: 1500px;
+}
+.navbar-brand{
+    margin-left: 530px;
+  }
+  .card-title{
+    text-align: center;
+  }
+.card-text{
+    text-align: center;
+}
+.card , .card2 , .card3 , .card4 , .card5 , .card6 , .card7 , .card8:hover
+{
+    transition: 0.2s;
+}
+.btn{
+    margin-left: 70px;
+}
+.card{
+    margin-left: 250px;
+    margin-top: 50px;
+    height: 462px;
+}
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.card .content {
+    padding: 20px;
+    text-align: center;
+}
+.card2{
+    margin-left: 600px;
+    margin-top: 50px;
+    height: 462px;
+}
+.card2:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.card2 .content {
+    padding: 20px;
+    text-align: center;
+} 
+.card3{
+    margin-left: 950px;
+    margin-top: -462px;
+    height: 462px;
+}
+.card3:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.card3.content {
+    padding: 20px;
+    text-align: center;
+} 
+.card4{
+    margin-left: 1300px;
+    margin-top: -462px;
+    height: 462px;
+}
+.card4:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.card .content {
+    padding: 20px;
+    text-align: center;
+} 
+.card5{
+    margin-left: 250px;
+    margin-top: 100px;
+    height: 462px;
+}
+.card5:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.card5.content {
+    padding: 20px;
+    text-align: center;
+} 
+.card6{
+    margin-left: 600px;
+    margin-top: -462px;
+    height: 462px;
+}
+.card6:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.card6.content {
+    padding: 20px;
+    text-align: center;
+} 
+.card7{
+    margin-left: 950px;
+    margin-top: -462px;
+    height: 462px;
+}
+.card7:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.card7.content {
+    padding: 20px;
+    text-align: center;
+} 
+.card8{
+    margin-left: 1300px;
+    margin-top: -462px;
+    height: 462px;
+}
+.card8:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.card8.content {
+    padding: 20px;
+    text-align: center;
+}
+.footer{
+  margin-top: 200px;
+}
+
